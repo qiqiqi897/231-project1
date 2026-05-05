@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "strategy_name": "mean_reversion_bottomk",
+    "initial_capital": 1000000.0,
+    "start_date": "2024-05-09",
+    "end_date": "2026-04-10",
+    "num_days": 481,
+    "num_assets": 101
+  },
+  "outputs": {
+    "nav": "outputs/meanrev_20d_bottom10/nav.csv",
+    "daily_returns": "outputs/meanrev_20d_bottom10/daily_returns.csv",
+    "weights": "outputs/meanrev_20d_bottom10/weights.csv",
+    "summary": "outputs/meanrev_20d_bottom10/summary.csv",
+    "nav_curve": "outputs/meanrev_20d_bottom10/nav_curve.png"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "strategy_name": "single_stock_rsi_reversion",
+    "initial_capital": 1000000.0,
+    "start_date": "2024-05-09",
+    "end_date": "2026-04-10",
+    "num_days": 481,
+    "num_assets": 1
+  },
+  "outputs": {
+    "nav": "outputs/deliverables/deliverable3_single_stock/single_stock_rsi_reversion/nav.csv",
+    "pnl": "outputs/deliverables/deliverable3_single_stock/single_stock_rsi_reversion/pnl.csv",
+    "daily_returns": "outputs/deliverables/deliverable3_single_stock/single_stock_rsi_reversion/daily_returns.csv",
+    "weights": "outputs/deliverables/deliverable3_single_stock/single_stock_rsi_reversion/weights.csv",
+    "summary": "outputs/deliverables/deliverable3_single_stock/single_stock_rsi_reversion/summary.csv",
+    "nav_curve": "outputs/deliverables/deliverable3_single_stock/single_stock_rsi_reversion/nav_curve.png"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "strategy_name": "equal_weight",
+    "initial_capital": 1000000.0,
+    "start_date": "2024-05-09",
+    "end_date": "2026-04-10",
+    "num_days": 481,
+    "num_assets": 101
+  },
+  "outputs": {
+    "nav": "outputs/equal_weight/nav.csv",
+    "pnl": "outputs/equal_weight/pnl.csv",
+    "daily_returns": "outputs/equal_weight/daily_returns.csv",
+    "weights": "outputs/equal_weight/weights.csv",
+    "summary": "outputs/equal_weight/summary.csv",
+    "nav_curve": "outputs/equal_weight/nav_curve.png"
+  }
+}

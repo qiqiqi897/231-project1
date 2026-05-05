@@ -1,0 +1,9 @@
+metric,value
+start_nav,1000000.0
+end_nav,2945941.836326366
+cumulative_return,1.9459418363263659
+annualized_return,0.7612886694848895
+annualized_volatility,0.2902466833281586
+sharpe_ratio,2.0973314786925923
+max_drawdown,-0.3320107241902127
+win_rate,0.4698544698544699

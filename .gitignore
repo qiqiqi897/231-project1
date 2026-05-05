@@ -1,0 +1,13 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略本地运行产生的输出（如果不需要展示）
+# outputs/
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
+
+# 如果数据文件非常大（通常 >100MB），GitHub 会报错
+# nasdaq100_daily_5y.csv
